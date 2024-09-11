@@ -4,6 +4,17 @@
     - [1.1 Raman Scattering](#11-raman-scattering)
     - [1.2 Raman Shift](#12-raman-shift)
     - [1.3 Vibration modes](#13-vibration-modes)
+    - [1.4 Fluorescence](#14-fluorescence)
+    - [1.5 Laser power vs Laser wavelength](#15-laser-power-vs-laser-wavelength)
+  - [2. Spectral Resolution](#2-spectral-resolution)
+    - [2.1 Slit](#21-slit)
+    - [2.2 Diffraction Gratings](#22-diffraction-gratings)
+    - [2.3 Spectrometer focal length](#23-spectrometer-focal-length)
+    - [2.4 Detectors](#24-detectors)
+    - [2.5 Excitation Laser](#25-excitation-laser)
+  - [3. Surface Enhanceed Raman Scattering (SERS)](#3-surface-enhanceed-raman-scattering-sers)
+  - [4. Confocal Raman Microscope](#4-confocal-raman-microscope)
+    - [4.1 Objective Lens](#41-objective-lens)
 
 
 # Raman Spectroscopy 
@@ -83,3 +94,107 @@ There are 6 ways of vibration.
 
 It is important to know that Raman can not detect every vibration modes.
 You will need to know whether the measured substance is `Raman Active` or not.
+
+### 1.4 Fluorescence
+
+`Fluorescence` is the term uses for describing the high background noise in the Raman spectrum.
+
+![image](https://www.edinst.com/wp-content/uploads/2020/03/Raman-Shift-768x493.png)
+
+The line in green has fluorescence which cover most of the peaks on the Raman scatter.
+
+Fluorescence can be caused by the sample, the substrate, or the optical elements of the objective len.
+
+One way to avoid this noise is to choose the laser wavelength with the longer wavelength (toward Near-Infrared) produce fewer fluorescence.
+
+### 1.5 Laser power vs Laser wavelength
+
+The intensity of Raman scattering is propotional to $\lambda^{-4}$.
+Thus, the longer wavelength (toward Near-Infrared), lower the Raman scatter.
+
+Raman Intensity varies following the (1) Acquisition/Exposure time and (2) Laser Power. If you want to obtain the same intensity with longer wavelength laser, you have to increase either the Acquisition/Exposure time or Laser Power. However, doing so will also incrase the risk of damanging the sample.
+
+
+## 2. Spectral Resolution
+
+[link](https://www.edinst.com/blog/spectral-resolution-in-raman-spectroscopy/)
+
+There are five factors that causes the resolution of measured spectrum. slit size, diffraction grating, spectrometer focal length, detector, and the excitation laser.
+
+For this section, I only summarized the article for the sake of reference. It is recommended that you read the original [link](https://www.edinst.com/blog/spectral-resolution-in-raman-spectroscopy/).
+
+### 2.1 Slit
+
+Slit effects the resolution and intensity.
+
+| Slit    | Resolution (sharpness) | Intensity |
+|---------|------------------------|-----------|
+| smaller | higher                 | lower     |
+| bigger  | lower                  | higher    |
+
+
+### 2.2 Diffraction Gratings
+
+Grating is the number of smaller gap defined as groove/millimetre (g/mm)
+
+Our Horiba instrument has two gratings. 600 g/mm and 1800 g/mm.
+
+The grating is used to disperses the signal onto the detector.
+With higher number of groove, we get a higher resolution but we will obtain smaller bandwidth.
+
+In addition, the theoretical wavelength limit ($\lambda$) with *N* grooves is $\frac{2}{N}$.
+
+| Grating (groove/mm) | Intensity | Resolution | Bandwidth | Upper Limit |
+|---------------------|-----------|------------|-----------|-------------|
+| 600                 | higher    | lower      | bigger    | < ~833 nm   |
+| 1800                | lower     | higher     | smaller   | < ~556 nm   |
+
+### 2.3 Spectrometer focal length
+
+I don't know the focal length of our Horiba instrument.
+
+![image](https://www.edinst.com/wp-content/uploads/2020/07/Image-3-768x569.png)
+
+
+
+### 2.4 Detectors
+
+> Detector choice is concerned more with excitation laser source and detector speed and the detector is not chosen for its enhancement of spectral resolution. Simply, detectors used in Raman spectroscopy have varying pixel size, and the **smaller the pixel size** the **higher the spectral resolution**.
+
+### 2.5 Excitation Laser
+
+> The **spectral resolution decreases** as the **excitation wavelength decreases** since Raman spectra uses an energy related unit (wavenumber, cm-1)
+
+## 3. Surface Enhanceed Raman Scattering (SERS)
+
+[link](https://www.edinst.com/blog/surfaced-enhanced-raman-scattering-sers/)
+
+There will be time you encounter this term.
+Eseentailly, it is a way to increase the intensity of Raman Scattering by placing the analyte (object you want to measure) on the SERS substrate.
+
+However, we need to becareful with what SERS substrate we chose. If your analyte required this acquisition technique, you better study this more.
+
+## 4. Confocal Raman Microscope
+
+[link](https://www.edinst.com/blog/what-is-confocal-raman-microscopy/)
+
+![image](https://www.edinst.com/wp-content/uploads/2020/06/Confocal-Raman-Microscope-Image-1-768x732.png)
+
+Our Horiba instrument is this.
+
+The interesting is the objective lens.
+
+### 4.1 Objective Lens
+
+The Objective lens is a microscope len that will both use for focusing the laser beam on the analyte and obtaing the scattering signal. When we selecting a len, we consider (1) Magnification power (5x, 10x, 100x), (2) Numerical Aperture (NA). With this and excitation wavelength, we can calculate the `Lateral Spatial Resolution` as follow
+
+$$ \texttt{Lateral Spatial Resolution} = \frac{0.61\lambda}{\texttt{NA}}$$
+
+In our collection, we have three lens.
+Below is the table calculating the Lateral Spatial Resolution when using 785 nm excitation laser.
+
+| No | Magnification Power | Numerical Aperture (NA) | Lateral Spatial Resolution |
+|----|---------------------|-------------------------|----------------------------|
+| 1  |  5X                 | Unknown                 | biggest number of all      |
+| 2  | 10X                 | 0.30                    | 1596 nm                    |
+| 3  | 50X                 | 0.50                    | 958  nm                    |
