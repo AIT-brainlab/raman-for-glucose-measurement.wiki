@@ -15,6 +15,7 @@
   - [3. Surface Enhanceed Raman Scattering (SERS)](#3-surface-enhanceed-raman-scattering-sers)
   - [4. Confocal Raman Microscope](#4-confocal-raman-microscope)
     - [4.1 Objective Lens and Lateral Spatial Resolution](#41-objective-lens-and-lateral-spatial-resolution)
+  - [5. Determining Focal Length](#5-determining-focal-length)
 
 
 # Raman Spectroscopy 
@@ -204,3 +205,32 @@ Below is the table calculating the Lateral Spatial Resolution when using 785 nm 
 The word `lateral` here means the planar X-Y in 3D.
 It is mostly the ability to block out-of-focus Raman scatter which result in cloudy singals.
 It is well explained [here](https://www.edinst.com/blog/pinhole-confocal-microscope/)
+
+## 5. Determining Focal Length
+[link](https://www.researchgate.net/post/How_do_I_get_to_know_the_focal_length_of_an_objective_lens_from_the_known_magnification_and_numerical_aperture#:~:text=If%20this%20is%20a%20microscope,pupil%20at%20the%20observer's%20iris.)
+
+> **James A Carter III**
+> 
+> If this is a microscope objective working at finite conjugates, then the **focal length can be computed from the standard tube length.** The conventional microscope will create a real image in the tube that the eyepiece will image to (or near) infinity with the exit pupil at the observer's iris. The standard tube length is generally 160mm but some vendors use values as large as 210mm.
+
+> **Stephen Eckhardt**
+>
+> I confirm James Carter's answer. If you have a DIN microscope objective (160mm tube length, not infinity corrected), then the focal length is given by the following:
+> 
+> flange - object distance = 45 mm
+> 
+> flange - image distance = 150 mm
+> 
+> total track = 150 + 45 = 195 mm
+> 
+> effective object distance (s) = 195 / (m + 1), where m = magnification
+> 
+> effective focal length = m * s / (m + 1)
+> 
+> For a 45X objective, this works out to
+> 
+> However, if the objective is infinity corrected, as James says, the focal length depends on the focal length of the tube lens for which it was designed. If the objective has an M25 thread, it was designed for Leica or Nikon, and the tube lens focal length(TLFL) is 200mm. If the thread is RMS (0.8" x 36 TPI), it could be Olympus (TLFL = 180mm) or Zeiss (TLFL = 165mm). Other tube lens focal lengths are possible. Given the TLFL, the objective focal length is:
+> 
+> FL = TLFL / m
+> 
+> HTH
