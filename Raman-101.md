@@ -14,7 +14,7 @@
     - [2.5 Excitation Laser](#25-excitation-laser)
   - [3. Surface Enhanceed Raman Scattering (SERS)](#3-surface-enhanceed-raman-scattering-sers)
   - [4. Confocal Raman Microscope](#4-confocal-raman-microscope)
-    - [4.1 Objective Lens](#41-objective-lens)
+    - [4.1 Objective Lens and Lateral Spatial Resolution](#41-objective-lens-and-lateral-spatial-resolution)
 
 
 # Raman Spectroscopy 
@@ -149,6 +149,8 @@ In addition, the theoretical wavelength limit ($\lambda$) with *N* grooves is $\
 | 600                 | higher    | lower      | bigger    | < ~833 nm   |
 | 1800                | lower     | higher     | smaller   | < ~556 nm   |
 
+More about Grating can be read from [here](https://www.edinst.com/technical-note-grating-selection-for-raman-spectroscopy/)
+
 ### 2.3 Spectrometer focal length
 
 I don't know the focal length of our Horiba instrument.
@@ -184,7 +186,7 @@ Our Horiba instrument is this.
 
 The interesting is the objective lens.
 
-### 4.1 Objective Lens
+### 4.1 Objective Lens and Lateral Spatial Resolution
 
 The Objective lens is a microscope len that will both use for focusing the laser beam on the analyte and obtaing the scattering signal. When we selecting a len, we consider (1) Magnification power (5x, 10x, 100x), (2) Numerical Aperture (NA). With this and excitation wavelength, we can calculate the `Lateral Spatial Resolution` as follow
 
@@ -198,3 +200,7 @@ Below is the table calculating the Lateral Spatial Resolution when using 785 nm 
 | 1  |  5X                 | Unknown                 | biggest number of all      |
 | 2  | 10X                 | 0.30                    | 1596 nm                    |
 | 3  | 50X                 | 0.50                    | 958  nm                    |
+
+The word `lateral` here means the planar X-Y in 3D.
+It is mostly the ability to block out-of-focus Raman scatter which result in cloudy singals.
+It is well explained [here](https://www.edinst.com/blog/pinhole-confocal-microscope/)
