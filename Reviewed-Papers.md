@@ -1,7 +1,6 @@
 - [2020 | Quantitative analysis of human blood serum using vibrational spectroscopy](#2020--quantitative-analysis-of-human-blood-serum-using-vibrational-spectroscopy)
   - [Equipments](#equipments)
   - [Samples](#samples)
-- [Preparation of Liquid and Solid Samples](#preparation-of-liquid-and-solid-samples)
 
 
 # 2020 | Quantitative analysis of human blood serum using vibrational spectroscopy
@@ -62,18 +61,3 @@ Range of glucose concentration
 > **0 - 220 mg/dL**: F. Bonnier, H. Blasco, C. Wasselet, G. Brachet, R. Respaud, L.F.C.S. Carvalho, D. Bertrand, M.J. Baker, H.J. Byrne, I. Chourpa, Ultra-filtration of human serum for improved quantitative analysis of low molecular weight biomarkers using ATR-IR spectroscopy, Analyst 142 (2017) 1285–1298, doi:http://dx.doi.org/10.1039/c6an01888b.
 > 
 > **440 mg/dL**    :  D.R. Parachalil, C. Bruno, F. Bonnier, H. Blasco, I. Chourpa, M.J. Baker, J. McIntyre, H.J. Byrne, Analysis of bodily fluids using vibrational spectroscopy: a direct comparison of Raman scattering and infrared absorption techniques for the case of glucose in blood serum, Analyst 144 (2019) 3334–3346, doi:http://dx.doi.org/10.1039/c9an00125e.
-
-# Preparation of Liquid and Solid Samples
-*Brian M. Cullum and Tuan Vo-Dinh*
-
-> Ref link
-> 
-> [link](https://application.wiley-vch.de/books/sample/3527321500_c01.pdf)
-
-Here is a simple footnote[^2].
-
-A footnote can also have multiple lines[^3].
-
-[^2]: My reference.
-[^3]: To add line breaks within a footnote, prefix new lines with 2 spaces.
-  This is a second line.

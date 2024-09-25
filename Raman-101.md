@@ -16,6 +16,7 @@
   - [4. Confocal Raman Microscope](#4-confocal-raman-microscope)
     - [4.1 Objective Lens and Lateral Spatial Resolution](#41-objective-lens-and-lateral-spatial-resolution)
   - [5. Determining Focal Length](#5-determining-focal-length)
+  - [6. Preparation of Liquid and Solid Samples](#6-preparation-of-liquid-and-solid-samples)
 
 
 # Raman Spectroscopy 
@@ -234,3 +235,11 @@ It is well explained [here](https://www.edinst.com/blog/pinhole-confocal-microsc
 > FL = TLFL / m
 > 
 > HTH
+
+## 6. Preparation of Liquid and Solid Samples
+*Brian M. Cullum and Tuan Vo-Dinh*
+
+> Ref [link](https://application.wiley-vch.de/books/sample/3527321500_c01.pdf)
+
+In summary, there step to consider when you want to meaure liquid/solution sample.
+But it seems that this is irrelevant to our blood sample.
