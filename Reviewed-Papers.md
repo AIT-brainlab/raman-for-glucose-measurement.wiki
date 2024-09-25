@@ -70,4 +70,10 @@ Range of glucose concentration
 > 
 > [link](https://application.wiley-vch.de/books/sample/3527321500_c01.pdf)
 
+Here is a simple footnote[^2].
 
+A footnote can also have multiple lines[^3].
+
+[^2]: My reference.
+[^3]: To add line breaks within a footnote, prefix new lines with 2 spaces.
+  This is a second line.
