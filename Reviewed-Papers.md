@@ -66,4 +66,8 @@ Range of glucose concentration
 # Preparation of Liquid and Solid Samples
 *Brian M. Cullum and Tuan Vo-Dinh*
 
-https://application.wiley-vch.de/books/sample/3527321500_c01.pdf
+> Ref link
+> 
+> [link](https://application.wiley-vch.de/books/sample/3527321500_c01.pdf)
+
+
