@@ -51,8 +51,9 @@ What we learn from this paper are the following.
 | Serum | [Lab](#serum-detail) |
 | Glucose | D-glucose (Fisher scientific, UK) |
 
-><a name="serum-detail"></a>
->Sterile filtered human serum from normal mixed pool (off the clot) was (1) purchased from TCS Biosciences (Ireland), or Sigma Aldrich (Ireland) (2) was donated by the University Hospital (CHU) Bretonneau de Tours (France), as part of the Cancéropôle du Grand-Ouest consortium.
+> **Lab** <a name="serum-detail"></a>
+>
+> Sterile filtered human serum from normal mixed pool (off the clot) was (1) purchased from TCS Biosciences (Ireland), or Sigma Aldrich (Ireland) (2) was donated by the University Hospital (CHU) Bretonneau de Tours (France), as part of the Cancéropôle du Grand-Ouest consortium.
 
 Range of glucose concentration
 
