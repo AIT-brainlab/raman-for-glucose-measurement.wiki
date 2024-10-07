@@ -1,5 +1,5 @@
 
-![[substrate.png]]
+![image](substrate.png)
 
 | Item             | Value            |
 | ---------------- | ---------------- |
