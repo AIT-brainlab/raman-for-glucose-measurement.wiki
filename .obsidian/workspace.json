@@ -4,23 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "c22cec62635ab66e",
+        "id": "423358ae6b46561e",
         "type": "tabs",
         "children": [
           {
-            "id": "f410590fdd3d3a60",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "papers/2019 - Analysis of bodily fluids using Vibrational Spectroscopy A direct comparison of Raman scattering and Infrared absorption techniques for the case of glucose in blood serum.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "333297d254fab30a",
+            "id": "db8ff2aac15b79ec",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -31,8 +19,7 @@
               }
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -82,7 +69,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 317.5
   },
   "right": {
     "id": "c97c060f5281946e",
@@ -168,18 +155,18 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6e415caccc7e51ff",
+  "active": "db8ff2aac15b79ec",
   "lastOpenFiles": [
+    "papers/2019 - Analysis of bodily fluids using Vibrational Spectroscopy A direct comparison of Raman scattering and Infrared absorption techniques for the case of glucose in blood serum.md",
+    "papers/2020 - Quantitative analysis of human blood serum using vibrational spectroscopy.md",
+    "experiments/20201007 - Substrate.md",
     "graph/substrate.png",
     "graph/substrate.pdf",
-    "experiments/20201007 - Substrate.md",
     "graph",
     "Experiment.md",
     "experiments",
     "Home.md",
     "Equipment.md",
-    "papers/2019 - Analysis of bodily fluids using Vibrational Spectroscopy A direct comparison of Raman scattering and Infrared absorption techniques for the case of glucose in blood serum.md",
-    "papers/2020 - Quantitative analysis of human blood serum using vibrational spectroscopy.md",
     "Reviewed-Papers.md",
     "papers",
     "Introduction.md",
