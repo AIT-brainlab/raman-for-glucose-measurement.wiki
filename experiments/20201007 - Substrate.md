@@ -1,4 +1,5 @@
-![[substrate.pdf]]
+
+![[substrate.png]]
 
 | Item             | Value            |
 | ---------------- | ---------------- |

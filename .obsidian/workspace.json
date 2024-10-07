@@ -25,30 +25,6 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "b521b227fec814e6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Experiment.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "e8255f0bf307a4b1",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
                 "file": "experiments/20201007 - Substrate.md",
                 "mode": "source",
                 "source": false
@@ -56,7 +32,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -194,6 +170,7 @@
   },
   "active": "6e415caccc7e51ff",
   "lastOpenFiles": [
+    "graph/substrate.png",
     "graph/substrate.pdf",
     "experiments/20201007 - Substrate.md",
     "graph",
