@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "423358ae6b46561e",
+        "id": "2eb1d5f77aa19c62",
         "type": "tabs",
         "children": [
           {
-            "id": "db8ff2aac15b79ec",
+            "id": "b718cd4d375f54f5",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "experiments/20201007 - Substrate.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "experiments/20201007 - Substrate.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "experiments/20201007 - Substrate.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "experiments/20201007 - Substrate.md"
+                "file": "Home.md"
               }
             }
           },
@@ -155,11 +155,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "db8ff2aac15b79ec",
+  "active": "b718cd4d375f54f5",
   "lastOpenFiles": [
+    "Untitled.canvas",
+    "experiments/20201007 - Substrate.md",
     "papers/2019 - Analysis of bodily fluids using Vibrational Spectroscopy A direct comparison of Raman scattering and Infrared absorption techniques for the case of glucose in blood serum.md",
     "papers/2020 - Quantitative analysis of human blood serum using vibrational spectroscopy.md",
-    "experiments/20201007 - Substrate.md",
     "graph/substrate.png",
     "graph/substrate.pdf",
     "graph",
@@ -175,7 +176,6 @@
     "Raman-101 1.md",
     "2024-W40.md",
     "template",
-    "Untitled.canvas",
     "2024-10-03.md"
   ]
 }
