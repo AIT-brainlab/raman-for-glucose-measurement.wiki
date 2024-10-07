@@ -8,7 +8,9 @@
 | Laser            | 785 nm           |
 | Laser Power      | 10, 0.7 A, 350 W |
 | Objective Len    | 10X              |
+
 All the signals are normalized with summation method. 
+
 **Baseline Signal**
 The baseline signal is `silicon-pure` in blue. 
 The laser is shine directly on the silicon surface where it gives us the highest peak at 520.7 $cm^{-1}$.
