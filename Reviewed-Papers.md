@@ -2,7 +2,7 @@
 
 ## 2020 - Quantitative analysis of human blood serum using vibrational spectroscopy
 
-[detail](paper/)
+[detail](papers/2020%20-%20Quantitative%20analysis%20of%20human%20blood%20serum%20using%20vibrational%20spectroscopy.md)
 
 **Key points**:
 1. Glucose is a `lower molecular weight fraction`
