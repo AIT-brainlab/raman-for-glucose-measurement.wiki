@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "46ff10ffdf923bb6",
+        "id": "69505f505d77c59a",
         "type": "tabs",
         "children": [
           {
-            "id": "c32a4f8e9834afb8",
+            "id": "5275dddd8974e0bd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "papers/2019 - Analysis of bodily fluids using Vibrational Spectroscopy A direct comparison of Raman scattering and Infrared absorption techniques for the case of glucose in blood serum.md",
-                "mode": "source",
+                "file": "papers/2020 - Quantitative analysis of human blood serum using vibrational spectroscopy.md",
+                "mode": "preview",
                 "source": true
               }
             }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "papers/2019 - Analysis of bodily fluids using Vibrational Spectroscopy A direct comparison of Raman scattering and Infrared absorption techniques for the case of glucose in blood serum.md",
+                "file": "papers/2020 - Quantitative analysis of human blood serum using vibrational spectroscopy.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "papers/2019 - Analysis of bodily fluids using Vibrational Spectroscopy A direct comparison of Raman scattering and Infrared absorption techniques for the case of glucose in blood serum.md",
+                "file": "papers/2020 - Quantitative analysis of human blood serum using vibrational spectroscopy.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "papers/2019 - Analysis of bodily fluids using Vibrational Spectroscopy A direct comparison of Raman scattering and Infrared absorption techniques for the case of glucose in blood serum.md"
+                "file": "papers/2020 - Quantitative analysis of human blood serum using vibrational spectroscopy.md"
               }
             }
           },
@@ -138,7 +138,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 3
       }
     ],
     "direction": "horizontal",
@@ -155,14 +155,13 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c32a4f8e9834afb8",
+  "active": "5275dddd8974e0bd",
   "lastOpenFiles": [
+    "papers/2019 - Analysis of bodily fluids using Vibrational Spectroscopy A direct comparison of Raman scattering and Infrared absorption techniques for the case of glucose in blood serum.md",
     "Reviewed-Papers.md",
     "Home.md",
-    "papers/2019 - Analysis of bodily fluids using Vibrational Spectroscopy A direct comparison of Raman scattering and Infrared absorption techniques for the case of glucose in blood serum.md",
     "Untitled.canvas",
     "experiments/20201007 - Substrate.md",
-    "papers/2019 - Analysis of bodily fluids using Vibrational Spectroscopy A direct comparison of Raman scattering and Infrared absorption techniques for the case of glucose in blood serum.md",
     "papers/2020 - Quantitative analysis of human blood serum using vibrational spectroscopy.md",
     "graph/substrate.png",
     "graph/substrate.pdf",

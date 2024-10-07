@@ -1,11 +1,11 @@
-- [[#Equipments|Equipments]]
-- [[#Samples|Samples]]
-- [[#Preprocessing|Preprocessing]]
-- [[#Analysis|Analysis]]
-- [[#Measurement|Measurement]]
-- [[#Reference Signal|Reference Signal]]
-- [[#Result|Result]]
-- [[#Discussion|Discussion]]
+- [Equipments](#Equipments)
+- [Samples](#Samples)
+- [Preprocessing](#Preprocessing)
+- [Analysis](#Analysis)
+- [Measurement](#Measurement)
+- [Reference Signal](#Reference Signal)
+- [Result](#Result)
+- [Discussion](#Discussion)
 
 
 ![](https://cellgs.e2ecdn.co.uk/Pages/serum-vs-plasma.jpg)
